@@ -1,0 +1,17 @@
+[2026-07-04 14:26:37] [INFO] Application starting up.
+[2026-07-04 14:26:37] [INFO] Interactive menu loop started. Database path: data/students.db
+[2026-07-04 14:26:37] [INFO] Added student: ID 2, Name: Abbas
+[2026-07-04 14:26:37] [INFO] Added student: ID 1, Name: Hussain
+[2026-07-04 14:26:37] [INFO] Loaded database from data/students.db (2 loaded, 0 skipped)
+[2026-07-04 14:28:01] [INFO] Added student: ID 3, Name: Ali
+[2026-07-04 14:28:15] [INFO] Saved database (3 records) to data/students.db
+[2026-07-04 14:30:05] [INFO] Updated student with ID 1
+[2026-07-04 14:30:39] [INFO] Saved database (3 records) to data/students.db
+[2026-07-04 14:30:39] [INFO] Application shutting down cleanly.
+[2026-07-04 20:07:13] [INFO] Application starting up.
+[2026-07-04 20:07:13] [INFO] Interactive menu loop started. Database path: data/students.db
+[2026-07-04 20:07:13] [INFO] Added student: ID 3, Name: Ali
+[2026-07-04 20:07:13] [INFO] Added student: ID 1, Name: Hussain
+[2026-07-04 20:07:13] [INFO] Added student: ID 2, Name: Abbas
+[2026-07-04 20:07:13] [INFO] Loaded database from data/students.db (3 loaded, 0 skipped)
+[2026-07-04 20:08:16] [INFO] Application shutting down cleanly.

@@ -1,0 +1,20 @@
+# Compiled Lisp Files (FASLs)
+*.fasl
+*.fas
+*.dfsl
+*.cfsl
+*.lx64fsl
+*.lx32fsl
+*.x86f
+*.dx32fsl
+*.dx64fsl
+
+# Editor Backup / Temp Files
+*~
+\#*\#
+.#*
+
+# System/Environment
+.asdf/
+.asd-lock
+/data/students.db

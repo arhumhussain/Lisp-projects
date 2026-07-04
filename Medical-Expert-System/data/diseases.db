@@ -1,0 +1,11 @@
+((:ID "D01" :NAME "Common Cold" :DESCRIPTION
+  "A mild viral infection of the nose and throat." :SYMPTOMS ("S02" "S07"))
+ (:ID "D02" :NAME "Influenza" :DESCRIPTION
+  "A highly contagious viral infection of the respiratory passages causing fever and severe aching."
+  :SYMPTOMS ("S01" "S04" "S06"))
+ (:ID "D03" :NAME "Covid-19" :DESCRIPTION
+  "A respiratory illness caused by the SARS-CoV-2 virus, ranging from mild symptoms to severe illness."
+  :SYMPTOMS ("S01" "S02" "S05"))
+ (:ID "D04" :NAME "Strep Throat" :DESCRIPTION
+  "A bacterial infection that causes pain and inflammation in the throat."
+  :SYMPTOMS ("S01" "S03")))

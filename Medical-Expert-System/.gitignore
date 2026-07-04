@@ -1,0 +1,25 @@
+# Compiled files
+*.fasl
+*.dx64fsl
+*.dfsl
+*.pfsl
+*.lx64fsl
+*.lx32fsl
+*.lib
+*.x86fsl
+*.fas
+
+# Editor backups & swaps
+*~
+*.swp
+.\#*
+\#*\#
+
+# System/IDE files
+.DS_Store
+.idea/
+.vscode/
+
+# Logs & temporary files
+logs/*.log
+/data/*.db.tmp

@@ -1,0 +1,7 @@
+((:ID "S01" :NAME "Fever" :DEFAULT-SEVERITY 5)
+ (:ID "S02" :NAME "Cough" :DEFAULT-SEVERITY 4)
+ (:ID "S03" :NAME "Sore Throat" :DEFAULT-SEVERITY 4)
+ (:ID "S04" :NAME "Fatigue" :DEFAULT-SEVERITY 5)
+ (:ID "S05" :NAME "Loss of Taste or Smell" :DEFAULT-SEVERITY 7)
+ (:ID "S06" :NAME "Muscle Aches" :DEFAULT-SEVERITY 5)
+ (:ID "S07" :NAME "Congestion" :DEFAULT-SEVERITY 3))

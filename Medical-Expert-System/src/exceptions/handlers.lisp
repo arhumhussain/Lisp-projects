@@ -1,0 +1,22 @@
+(in-package #:medical-expert-system)
+
+(defmacro with-exception-handling (&body body)
+  "Executes BODY inside a protective environment, catching and logging any system conditions."
+  (let ((err-sym (gensym "ERR")))
+    `(handler-case
+         (progn ,@body)
+       (validation-error (,err-sym)
+         (log-warn "Validation failed: ~A" (error-message ,err-sym))
+         (values nil ,err-sym))
+       (database-error (,err-sym)
+         (log-error "Database system failure: ~A" (error-message ,err-sym))
+         (values nil ,err-sym))
+       (inference-error (,err-sym)
+         (log-error "Inference engine halted: ~A" (error-message ,err-sym))
+         (values nil ,err-sym))
+       (medical-expert-error (,err-sym)
+         (log-error "General medical system error: ~A" (error-message ,err-sym))
+         (values nil ,err-sym))
+       (error (,err-sym)
+         (log-error "Unexpected system-level crash: ~A" ,err-sym)
+         (values nil ,err-sym)))))
